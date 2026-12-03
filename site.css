@@ -461,6 +461,8 @@ body.is-stuck .masthead{
 }
 .svc-intro .intro-text{font-size:clamp(19px,1.9vw,27px);line-height:1.4}
 .svc-lede{margin:clamp(18px,3vh,28px) 0 0}
+/* the About history runs its detail the full width of the statement above */
+.svc-lede--full{max-width:none}
 /* a section set on a slightly deeper tone, to part it from its neighbours */
 .sec--tint{background:var(--tint)}
 .sec-title{margin-bottom:clamp(30px,5vh,52px)}
