@@ -713,6 +713,34 @@ body.is-stuck .masthead{
 }
 .band .lede{margin:0 auto clamp(30px,4.5vh,48px)}
 .band .actions{justify-content:center}
+/* Get a quote: the two estimating mailboxes as cards, then a quiet line
+   for calling or the contact page */
+.band--quote .band-inner{max-width:min(860px,100%)}
+.band--quote .lede{max-width:56ch}
+.quote-routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.4vw,18px);margin:0 0 clamp(26px,4vh,40px);text-align:left}
+.quote-route{
+  display:flex;flex-direction:column;gap:10px;min-height:100%;
+  padding:clamp(20px,2.4vw,28px);color:var(--paper);text-decoration:none;
+  background:rgba(12,17,22,.55);box-shadow:inset 0 0 0 1px var(--hair);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  transition:background-color .3s ease,color .3s ease,box-shadow .3s ease;
+}
+.quote-route-tag{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);transition:color .3s ease}
+.quote-route-title{font-size:clamp(19px,1.7vw,24px);font-weight:700;letter-spacing:-.015em;line-height:1.2}
+.quote-route-mail{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid var(--hair);font-family:var(--serif);font-weight:300;font-size:16px;opacity:.8;transition:border-color .3s ease,opacity .3s ease}
+.quote-route-mail svg{flex:none;transition:transform .3s ease,color .3s ease}
+.quote-route:hover,.quote-route:focus-visible{background:rgba(12,17,22,.75);box-shadow:inset 0 0 0 1px var(--accent)}
+.quote-route:hover .quote-route-mail,.quote-route:focus-visible .quote-route-mail{opacity:1}
+.quote-route:hover .quote-route-mail svg,.quote-route:focus-visible .quote-route-mail svg{transform:translateX(4px);color:var(--accent)}
+.quote-alt{margin:0;font-size:15px;color:rgba(242,239,233,.72)}
+.quote-alt a{color:var(--paper);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--hair)}
+.quote-alt a:hover,.quote-alt a:focus-visible{text-decoration-color:currentColor}
+.quote-alt-sep{margin:0 .6em;opacity:.5}
+.quote-alt-lead{margin-right:.75em}
+@media (max-width:640px){
+  .quote-routes{grid-template-columns:1fr}
+  .quote-route-mail{font-size:15px}
+}
 @media (max-width:1024px){
   .band-inner{max-width:none}
 }
