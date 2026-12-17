@@ -468,6 +468,36 @@ body.is-stuck .masthead{
 @media (max-width:860px){.svc-lede--full{max-width:none}}
 /* a section set on a slightly deeper tone, to part it from its neighbours */
 .sec--tint{background:var(--tint)}
+/* Contact information: the Contact Us page and above each page's Request A Bid band */
+/* a little more air: a taller section, and more room under the heading */
+.contact-sec{padding-top:clamp(100px,16vh,180px);padding-bottom:clamp(110px,18vh,200px)}
+.contact-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(48px,8vh,88px);padding-bottom:clamp(28px,4vh,40px);border-bottom:1px solid var(--hair)}
+.contact-head h2{margin:0;font-size:clamp(30px,4vw,56px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.contact-head p{margin:0;max-width:44ch;font-family:var(--serif);font-weight:300;font-size:17px;line-height:1.5;color:var(--mist)}
+.contact-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(56px,8vh,88px) clamp(32px,4vw,64px)}
+.contact-block h3{
+  display:flex;align-items:center;gap:12px;margin:0 0 26px;
+  font-size:clamp(20px,1.7vw,24px);font-weight:800;letter-spacing:-.02em;line-height:1.1;color:var(--paper);
+}
+.contact-block h3 svg{flex:none;color:var(--accent)}
+.contact-block address,.contact-list dd{
+  margin:0;font-style:normal;font-weight:400;
+  font-size:clamp(16px,1.2vw,18px);line-height:1.55;color:var(--paper);overflow-wrap:anywhere;
+}
+.contact-list{margin:0;padding:0;display:grid;gap:22px}
+.contact-list div{display:grid;gap:2px}
+.contact-list dt{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mist)}
+.contact-block a:not(.contact-link){
+  color:inherit;text-decoration:none;
+  background:linear-gradient(var(--accent),var(--accent)) left bottom/0 2px no-repeat;
+  padding-bottom:2px;
+  transition:background-size 420ms cubic-bezier(.3,0,.2,1),color 220ms ease;
+}
+.contact-block a:not(.contact-link):hover,.contact-block a:not(.contact-link):focus-visible{background-size:100% 2px;color:var(--accent)}
+.contact-note{margin:14px 0 0;font-family:var(--serif);font-weight:300;font-size:15px;line-height:1.5;color:var(--mist)}
+.contact-link{color:var(--paper);text-decoration-color:var(--accent);text-underline-offset:3px}
+@media (max-width:1100px){.contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.contact-grid{grid-template-columns:1fr}}
 .sec-title{margin-bottom:clamp(30px,5vh,52px)}
 /* What we build: the title on the left and, level with it on the right,
    the materials as one line with the finish note under it; the columns
