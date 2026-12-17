@@ -830,7 +830,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   gap:clamp(36px,6vw,90px);
   padding-bottom:clamp(44px,7vh,76px);
 }
-.foot-mark{font-size:20px}
+.foot-mark{font-size:20px;flex-direction:column;align-items:flex-start;gap:8px}
 .foot-line{
   margin:18px 0 0;font-family:var(--serif);font-weight:300;
   font-size:16px;line-height:1.55;color:var(--mist);max-width:38ch;
@@ -1193,6 +1193,7 @@ body.is-stuck .masthead{
   .mark{font-size:15px}
   /* phones keep the subtitle under the name too, with a little less room */
   .masthead .mark span{display:block;font-size:12px}
+  .foot-mark span{display:block;font-size:13px}
   .menu-mark{font-size:15px}
   .menu-mark span{font-size:12px}
   :root{--head-top:22px;--head-bottom:20px;--logo-h:58px}
@@ -1595,7 +1596,7 @@ body.is-stuck .masthead{
   <div class="foot-word" aria-hidden="true">CSI</div>
   <div class="foot-top">
     <div class="foot-brand">
-      <div class="mark foot-mark">CONSTRUCTION SERVICES, INC. <span>Architectural Metal Products</span></div>
+      <div class="mark foot-mark">CONSTRUCTION SERVICES, INC. <span>Architectural Metal Fabrication &amp; Laser Cutting</span></div>
       <p class="foot-line">Leaders in architectural metalwork and railings since 1967. Engineering, fabrication and installation from a single source.</p>
     </div>
     <nav class="foot-cols" aria-label="Footer links">
