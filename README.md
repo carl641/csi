@@ -40,7 +40,7 @@ over the photos; touch screens have none. It also turns on its own every
 the photo on hover or tap. A View case studies button sits in the
 section's top right corner.
 
-The CSI logo (`CSI Logo.avif` on the CDN) sits in the header's left corner
+The CSI logo (`CSI Logo1.png` on the CDN, served as AVIF/WebP via `-/format/auto/`) sits in the header's left corner
 and in the burger menu's copy of it; the footer keeps the name in type. Its
 height is `--logo-h` (with the header padding, in `site.css` and
 `index.html`), and the menu links, burger and dropdowns centre on it.
